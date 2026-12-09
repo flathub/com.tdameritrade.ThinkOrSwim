@@ -1,7 +1,7 @@
 [Desktop Entry]
 
-Name=ThinkOrSwim
-Comment=ThinkOrSwim Desktop
+Name=thinkorswim
+Comment=Trading platform for Charles Schwab accounts
 Exec=thinkorswim
 Type=Application
 Icon=com.tdameritrade.ThinkOrSwim

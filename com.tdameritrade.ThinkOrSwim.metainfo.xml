@@ -2,14 +2,14 @@
 <component type="desktop-application">
   <id>com.tdameritrade.ThinkOrSwim</id>
   <launchable type="desktop-id">com.tdameritrade.ThinkOrSwim.desktop</launchable>
-  <name>ThinkOrSwim</name>
-  <summary>ThinkOrSwim Desktop application</summary>
+  <name>thinkorswim</name>
+  <summary>Trading platform for Charles Schwab accounts</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary</project_license>
-  <developer id="com.tdameritrade">
-    <name>TD Ameritrade, Inc.</name>
+  <developer id="com.schwab">
+    <name>Charles Schwab &amp; Co., Inc.</name>
   </developer>
-  <url type="homepage">https://www.tdameritrade.com/tools-and-platforms/thinkorswim/desktop.page</url>
+  <url type="homepage">https://www.schwab.com/trading/thinkorswim</url>
   <description>
     <p>
       With thinkorswim Desktop® you get access to elite-level trading tools
@@ -30,6 +30,6 @@
     <content_attribute id="social-chat">intense</content_attribute>
   </content_rating>
   <releases>
-    <release version="1970.1.1" date="2021-03-26"/>
+    <release version="2026.12.05" date="2026-12-05"/>
   </releases>
 </component>
